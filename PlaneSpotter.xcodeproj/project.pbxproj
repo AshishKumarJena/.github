@@ -1,0 +1,516 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3C8077B820C04C9D93EA0F9E /* Aircraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAD7535ACFBF4443A2E40276 /* Aircraft.swift */; };
+		F8670317A7D34BA39035AFF4 /* Aircraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAD7535ACFBF4443A2E40276 /* Aircraft.swift */; };
+		A3278E9494A647E683797DA9 /* SpottingEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACB5EEE9F47A4AF3A07EB37B /* SpottingEntry.swift */; };
+		7C8E0ABBDDFF48348C2614CA /* SpottingEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACB5EEE9F47A4AF3A07EB37B /* SpottingEntry.swift */; };
+		78F8EF0C1C7C4726A6A8B37C /* WatchConnectivityPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33AA76FC24E848F8B4E9996A /* WatchConnectivityPayload.swift */; };
+		36942D9307A44CC5825C18A5 /* WatchConnectivityPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33AA76FC24E848F8B4E9996A /* WatchConnectivityPayload.swift */; };
+		01FFABECA04640C6A67FF360 /* OpenSkyClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7B8245C0FCF4F5A9DAFE88C /* OpenSkyClient.swift */; };
+		5B052B78E04D4B34ABDA346F /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEAC77047E634A2C8A82035C /* LocationManager.swift */; };
+		E12306B5779F43A0A1C1F473 /* PhoneConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 911BCF8D26584412B243DE72 /* PhoneConnectivityManager.swift */; };
+		078E67422BBB45089168BEE4 /* PlaneSpotterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8575AD17FEE14D87BB08C524 /* PlaneSpotterApp.swift */; };
+		7B88917C4456435689B33C36 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0BC28168CDF46DC9DB94C94 /* ContentView.swift */; };
+		3A989E8EE5224032BC5691EB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 74AF3D870FEB4C0BBB7912C9 /* Assets.xcassets */; };
+		58A62A3CC41E457BBDF29AAA /* PlaneSpotterWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA09BB2CF1524593BDB6618C /* PlaneSpotterWatchApp.swift */; };
+		7B0C270F85C44DECB5D016EA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEC6D6E26BE642CBB3B678F3 /* ContentView.swift */; };
+		4D898312C7D847E8A09EA2EF /* NearbyListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C352FB4511148EC96DD7F7D /* NearbyListView.swift */; };
+		12AC795409CC480C83B16876 /* AircraftDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD7BC6E70DBB4E4EA14C1A13 /* AircraftDetailView.swift */; };
+		96B2F9D4E1C747728957229F /* SpottingLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC2B79C1C36E4FF498C8F368 /* SpottingLogView.swift */; };
+		CE46875519F14D9790098221 /* WatchConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 279A6292098440158AD1ACDF /* WatchConnectivityManager.swift */; };
+		2B8000FEE7664ACF81CCBC5A /* SpottingLogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F317B38AD64478BA815033A /* SpottingLogStore.swift */; };
+		43EB767624D44E0F812B7F0E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E732C4B75D1840DBB83228B9 /* Assets.xcassets */; };
+		0C59C28881CF43B4805808C7 /* PlaneSpotter Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 86635839CD994C09873488C2 /* PlaneSpotter Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9C293BE4BD604BB899791A9F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BC143C7EDAC6465EA999136D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3323FA5455A8462CB0C627BD;
+			remoteInfo = "PlaneSpotter Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8F4F0ECE41A843EF8BE3FAF2 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				0C59C28881CF43B4805808C7 /* PlaneSpotter Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		EAD7535ACFBF4443A2E40276 /* Aircraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Aircraft.swift; sourceTree = "<group>"; };
+		ACB5EEE9F47A4AF3A07EB37B /* SpottingEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpottingEntry.swift; sourceTree = "<group>"; };
+		33AA76FC24E848F8B4E9996A /* WatchConnectivityPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityPayload.swift; sourceTree = "<group>"; };
+		A7B8245C0FCF4F5A9DAFE88C /* OpenSkyClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenSkyClient.swift; sourceTree = "<group>"; };
+		CEAC77047E634A2C8A82035C /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		911BCF8D26584412B243DE72 /* PhoneConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneConnectivityManager.swift; sourceTree = "<group>"; };
+		8575AD17FEE14D87BB08C524 /* PlaneSpotterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaneSpotterApp.swift; sourceTree = "<group>"; };
+		A0BC28168CDF46DC9DB94C94 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		74AF3D870FEB4C0BBB7912C9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E80EB80910F14881A462BF1D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EA09BB2CF1524593BDB6618C /* PlaneSpotterWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaneSpotterWatchApp.swift; sourceTree = "<group>"; };
+		CEC6D6E26BE642CBB3B678F3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9C352FB4511148EC96DD7F7D /* NearbyListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyListView.swift; sourceTree = "<group>"; };
+		CD7BC6E70DBB4E4EA14C1A13 /* AircraftDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AircraftDetailView.swift; sourceTree = "<group>"; };
+		DC2B79C1C36E4FF498C8F368 /* SpottingLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpottingLogView.swift; sourceTree = "<group>"; };
+		279A6292098440158AD1ACDF /* WatchConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityManager.swift; sourceTree = "<group>"; };
+		8F317B38AD64478BA815033A /* SpottingLogStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpottingLogStore.swift; sourceTree = "<group>"; };
+		E732C4B75D1840DBB83228B9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C472C93D54CA40DC8B8C28EC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A3394D14F74F42E7A52E23A9 /* PlaneSpotter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PlaneSpotter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		86635839CD994C09873488C2 /* PlaneSpotter Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "PlaneSpotter Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		80067324245645E8B599F72B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		07A742AF9DF34133830D3434 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		90BADE21243040D9B6751B04 = {
+			isa = PBXGroup;
+			children = (
+				0DA0EA605DD9471B87C5B225 /* PlaneSpotter */,
+				E1E6194DD5B14879AFC3E454 /* PlaneSpotter iOS */,
+				E50EC6E41B3B4A5081A2C567 /* PlaneSpotter Watch App */,
+				E0C564137684411BBC9087C3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E0C564137684411BBC9087C3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A3394D14F74F42E7A52E23A9 /* PlaneSpotter.app */,
+				86635839CD994C09873488C2 /* PlaneSpotter Watch App.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0DA0EA605DD9471B87C5B225 /* PlaneSpotter */ = {
+			isa = PBXGroup;
+			children = (
+				2BDD28703E384EF6B8ADCC2E /* Models */,
+				991901FA427244328688F76E /* Connectivity */,
+			);
+			path = PlaneSpotter;
+			sourceTree = "<group>";
+		};
+		2BDD28703E384EF6B8ADCC2E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				EAD7535ACFBF4443A2E40276 /* Aircraft.swift */,
+				ACB5EEE9F47A4AF3A07EB37B /* SpottingEntry.swift */,
+			);
+			path = Shared/Models;
+			sourceTree = "<group>";
+		};
+		991901FA427244328688F76E /* Connectivity */ = {
+			isa = PBXGroup;
+			children = (
+				33AA76FC24E848F8B4E9996A /* WatchConnectivityPayload.swift */,
+			);
+			path = Shared/Connectivity;
+			sourceTree = "<group>";
+		};
+		E1E6194DD5B14879AFC3E454 /* PlaneSpotter iOS */ = {
+			isa = PBXGroup;
+			children = (
+				8575AD17FEE14D87BB08C524 /* PlaneSpotterApp.swift */,
+				A0BC28168CDF46DC9DB94C94 /* ContentView.swift */,
+				A7B8245C0FCF4F5A9DAFE88C /* OpenSkyClient.swift */,
+				CEAC77047E634A2C8A82035C /* LocationManager.swift */,
+				911BCF8D26584412B243DE72 /* PhoneConnectivityManager.swift */,
+				74AF3D870FEB4C0BBB7912C9 /* Assets.xcassets */,
+				E80EB80910F14881A462BF1D /* Info.plist */,
+			);
+			path = "PlaneSpotter iOS";
+			sourceTree = "<group>";
+		};
+		E50EC6E41B3B4A5081A2C567 /* PlaneSpotter Watch App */ = {
+			isa = PBXGroup;
+			children = (
+				EA09BB2CF1524593BDB6618C /* PlaneSpotterWatchApp.swift */,
+				CEC6D6E26BE642CBB3B678F3 /* ContentView.swift */,
+				279A6292098440158AD1ACDF /* WatchConnectivityManager.swift */,
+				8F317B38AD64478BA815033A /* SpottingLogStore.swift */,
+				EDA9C351AEC6421B93804998 /* Views */,
+				E732C4B75D1840DBB83228B9 /* Assets.xcassets */,
+				C472C93D54CA40DC8B8C28EC /* Info.plist */,
+			);
+			path = "PlaneSpotter Watch App";
+			sourceTree = "<group>";
+		};
+		EDA9C351AEC6421B93804998 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9C352FB4511148EC96DD7F7D /* NearbyListView.swift */,
+				CD7BC6E70DBB4E4EA14C1A13 /* AircraftDetailView.swift */,
+				DC2B79C1C36E4FF498C8F368 /* SpottingLogView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5B8D1BB476564FB9B5CFE4BF /* PlaneSpotter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1FDFD052348447DCB30DE515 /* Build configuration list for PBXNativeTarget "PlaneSpotter" */;
+			buildPhases = (
+				FD100DFEF55E454DBDB4152E /* Sources */,
+				80067324245645E8B599F72B /* Frameworks */,
+				8BFDC327E2BA473F82FAECEB /* Resources */,
+				8F4F0ECE41A843EF8BE3FAF2 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				114C228438674D1BA6805E4E /* PBXTargetDependency */,
+			);
+			name = PlaneSpotter;
+			productName = PlaneSpotter;
+			productReference = A3394D14F74F42E7A52E23A9 /* PlaneSpotter.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3323FA5455A8462CB0C627BD /* PlaneSpotter Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 21FB6A6243D6404089493091 /* Build configuration list for PBXNativeTarget "PlaneSpotter Watch App" */;
+			buildPhases = (
+				07CCE8E5C4B844EEB8C4F19C /* Sources */,
+				07A742AF9DF34133830D3434 /* Frameworks */,
+				4E2B3CD1002F4058B3AFC97B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "PlaneSpotter Watch App";
+			productName = "PlaneSpotter Watch App";
+			productReference = 86635839CD994C09873488C2 /* PlaneSpotter Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BC143C7EDAC6465EA999136D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					5B8D1BB476564FB9B5CFE4BF = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					3323FA5455A8462CB0C627BD = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = B38D48BF712B4A09BA85D6A3 /* Build configuration list for PBXProject "PlaneSpotter" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 90BADE21243040D9B6751B04;
+			productRefGroup = E0C564137684411BBC9087C3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5B8D1BB476564FB9B5CFE4BF /* PlaneSpotter */,
+				3323FA5455A8462CB0C627BD /* PlaneSpotter Watch App */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8BFDC327E2BA473F82FAECEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A989E8EE5224032BC5691EB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4E2B3CD1002F4058B3AFC97B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				43EB767624D44E0F812B7F0E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FD100DFEF55E454DBDB4152E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3C8077B820C04C9D93EA0F9E /* Aircraft.swift in Sources */,
+				A3278E9494A647E683797DA9 /* SpottingEntry.swift in Sources */,
+				78F8EF0C1C7C4726A6A8B37C /* WatchConnectivityPayload.swift in Sources */,
+				01FFABECA04640C6A67FF360 /* OpenSkyClient.swift in Sources */,
+				5B052B78E04D4B34ABDA346F /* LocationManager.swift in Sources */,
+				E12306B5779F43A0A1C1F473 /* PhoneConnectivityManager.swift in Sources */,
+				078E67422BBB45089168BEE4 /* PlaneSpotterApp.swift in Sources */,
+				7B88917C4456435689B33C36 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		07CCE8E5C4B844EEB8C4F19C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F8670317A7D34BA39035AFF4 /* Aircraft.swift in Sources */,
+				7C8E0ABBDDFF48348C2614CA /* SpottingEntry.swift in Sources */,
+				36942D9307A44CC5825C18A5 /* WatchConnectivityPayload.swift in Sources */,
+				58A62A3CC41E457BBDF29AAA /* PlaneSpotterWatchApp.swift in Sources */,
+				7B0C270F85C44DECB5D016EA /* ContentView.swift in Sources */,
+				4D898312C7D847E8A09EA2EF /* NearbyListView.swift in Sources */,
+				12AC795409CC480C83B16876 /* AircraftDetailView.swift in Sources */,
+				96B2F9D4E1C747728957229F /* SpottingLogView.swift in Sources */,
+				CE46875519F14D9790098221 /* WatchConnectivityManager.swift in Sources */,
+				2B8000FEE7664ACF81CCBC5A /* SpottingLogStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		114C228438674D1BA6805E4E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3323FA5455A8462CB0C627BD /* PlaneSpotter Watch App */;
+			targetProxy = 9C293BE4BD604BB899791A9F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F214A23FD8AF4B72907510FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		90F0C02796A74165B13A5EA0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		8115E325098D4B0DA0614C9D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "PlaneSpotter iOS/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Plane Spotter";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Plane Spotter uses your location to find aircraft flying near you.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.planespotter.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		821B312B4F96423FAB915009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "PlaneSpotter iOS/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Plane Spotter";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Plane Spotter uses your location to find aircraft flying near you.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.planespotter.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		39B6D2CEF7DC4395B1687BF0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "PlaneSpotter Watch App/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Plane Spotter";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.planespotter.app;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.planespotter.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		79E6FFBAE0354F6DBAA8D728 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "PlaneSpotter Watch App/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Plane Spotter";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.planespotter.app;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.planespotter.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "watchos watchsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B38D48BF712B4A09BA85D6A3 /* Build configuration list for PBXProject "PlaneSpotter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F214A23FD8AF4B72907510FB /* Debug */,
+				90F0C02796A74165B13A5EA0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1FDFD052348447DCB30DE515 /* Build configuration list for PBXNativeTarget "PlaneSpotter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8115E325098D4B0DA0614C9D /* Debug */,
+				821B312B4F96423FAB915009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		21FB6A6243D6404089493091 /* Build configuration list for PBXNativeTarget "PlaneSpotter Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39B6D2CEF7DC4395B1687BF0 /* Debug */,
+				79E6FFBAE0354F6DBAA8D728 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BC143C7EDAC6465EA999136D /* Project object */;
+}

@@ -1,26 +1,56 @@
-# .github
+# Plane Spotter
 
-## Introduction
-Default files for [@TheAlgorithms](https://github.com/TheAlgorithms) repositories.
+Apple Watch plane-spotting app with a lightweight iPhone companion. The Watch shows live nearby aircraft and lets you save spots to a local log. The iPhone handles GPS and OpenSky Network ADS-B fetches, then sends results to the Watch over WatchConnectivity.
 
-GitHub will use and display default files for any public repository in [@TheAlgorithms](https://github.com/TheAlgorithms) organization that does not have its own file of that type in any of the following places:
+## Requirements
 
-- the root of the repository
-- the `.github` folder
-- the `docs` folder
+- macOS with Xcode 15+
+- iOS 17+ / watchOS 10+
+- Paired iPhone + Apple Watch (or Simulator pair)
+- Network access to [OpenSky Network](https://opensky-network.org/)
 
-For example, anyone who creates an issue or pull request in a public repository that does not have its own CONTRIBUTING file will see a link to the default CONTRIBUTING file.
+## Open in Xcode
 
-The files are not included in `clones`, `packages`, or `downloads` of individual repositories because they are stored only in the `.github` repository.
+1. Open `PlaneSpotter.xcodeproj`.
+2. Select your Development Team on both **PlaneSpotter** and **PlaneSpotter Watch App** targets.
+3. Choose the **PlaneSpotter** scheme.
+4. Run on a paired iPhone + Watch (device or simulator).
 
-## Supported file types
-The default file types supported by GitHub are as follows:
+## How it works
 
-- [`CODE_OF_CONDUCT`](https://help.github.com/en/articles/adding-a-code-of-conduct-to-your-project): A CODE_OF_CONDUCT file defines standards for how to engage in a community.
-- [`CONTRIBUTING`](https://help.github.com/en/articles/setting-guidelines-for-repository-contributors): A CONTRIBUTING file communicates how people should contribute to your project.
-- [`FUNDING`](https://help.github.com/en/articles/displaying-a-sponsor-button-in-your-repository): A FUNDING file displays a sponsor button in your repository to increase the visibility of funding options for your open source project. 
-- [`Issue and pull request templates`](https://help.github.com/en/articles/about-issue-and-pull-request-templates): Issue and pull request templates customize and standardize the information you'd like contributors to include when they open issues and pull requests in your repository. 
-- [`SECURITY`](https://help.github.com/en/articles/adding-a-security-policy-to-your-repository): 	A SECURITY file gives instructions for how to responsibly report a security vulnerability in your project.
-- [`SUPPORT`](https://help.github.com/en/articles/adding-support-resources-to-your-project): A SUPPORT file lets people know about ways to get help with your project.
+1. Open **Plane Spotter** on iPhone and allow location access.
+2. Open **Plane Spotter** on Apple Watch.
+3. Tap **Refresh** on the Watch (or wait for the automatic first request).
+4. The iPhone queries OpenSky for aircraft in a ~30 km box around you and pushes the list to the Watch.
+5. Open an aircraft and tap **Spot** to save it to the local Watch log.
+6. Swipe to the **Log** page to review past spots.
 
-Note: License files must be added to individual repositories so the file will be included when a project is cloned, packaged, or downloaded.
+## Project layout
+
+| Path | Role |
+|------|------|
+| `PlaneSpotter/Shared/` | Shared models + WatchConnectivity payload types |
+| `PlaneSpotter iOS/` | Location, OpenSky client, phone bridge UI |
+| `PlaneSpotter Watch App/` | Nearby list, detail, spotting log |
+| `PlaneSpotter.xcodeproj/` | Xcode project |
+
+## OpenSky notes
+
+- Uses anonymous `GET /api/states/all` with a bounding box.
+- Client-side throttle is ~12 seconds between fetches to reduce rate-limit risk.
+- Anonymous OpenSky quotas are limited; if you see HTTP 429, wait and retry.
+- Optional authenticated OpenSky credentials are not wired up in v1.
+
+## Simulator tips
+
+- Set a **Custom Location** on the iPhone Simulator (Features → Location) near an airport for useful results.
+- Keep both the iPhone and Watch apps running so WatchConnectivity stay reachable.
+- Simulator ADS-B results depend on OpenSky coverage for the simulated coordinates.
+
+## Out of scope (v1)
+
+- FlightAware / paid flight APIs
+- Airline logos
+- Complications
+- Push notifications
+- iCloud / account sync
